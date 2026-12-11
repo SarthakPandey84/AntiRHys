@@ -1,8 +1,8 @@
 fastapi
 uvicorn
 websockets
-opencv-python-headless
-mediapipe==0.10.14
+opencv-python-headless<4.12
+mediapipe==0.10.21
 pydantic
-numpy
+numpy<2
 pytest
